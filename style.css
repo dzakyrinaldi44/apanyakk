@@ -1,0 +1,6 @@
+body{margin:0;background:#111;color:#fff;font-family:Arial,sans-serif;text-align:center}
+.container{padding:20px}
+.hidden{display:none}
+#slideImage{max-width:90vw;max-height:70vh;border-radius:16px}
+button{padding:12px 24px;border:none;border-radius:12px;cursor:pointer}
+#caption{font-size:1.2rem;margin-top:16px}
